@@ -1,5 +1,9 @@
 """Write one AI-agent joke to the configured output directory.
 The chosen line ends with a deadpan twist on invented scholarly citations.
+
+Wit comes from the citation undermining itself; originality from the agent
+authoring its own evidence. Its earnest scholarly voice carries the joke
+to a clean landing on "it also wrote," without an explanation afterward.
 """
 
 import os
